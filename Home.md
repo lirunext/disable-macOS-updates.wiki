@@ -1,7 +1,7 @@
 Welcome to the disable-macOS-updates wiki!
 
 # 介绍
-这个项目的功能是屏蔽macOS系统更新提醒（小红点）。原理是通过修改hosts文件来屏蔽macOS系统和Apple服务器的联系，达到不显示更新提醒的目的。  
+这个项目的主要作用是屏蔽macOS系统更新提醒（小红点）。原理是通过修改hosts文件来屏蔽macOS系统和Apple服务器的联系，达到不显示更新提醒的目的。  
 
 目前仅在小范围内测试，可能有未知的副作用，生产环境和重要机器不建议修改。  
 
