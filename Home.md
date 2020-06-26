@@ -72,8 +72,6 @@ killall Dock
 2、服务器地址参考自苹果官网  
 
 https://support.apple.com/zh-cn/HT210060  
-
 https://support.apple.com/zh-cn/HT201999  
-
 https://support.apple.com/zh-cn/HT200149  
 
