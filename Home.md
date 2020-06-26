@@ -8,7 +8,7 @@ Welcome to the disable-macOS-updates wiki!
 # 使用方法
 以下任选一种即可。
 
-一、下载hosts替换系统原有的hosts  
+### 一、下载hosts替换系统原有的hosts  
 （此方法适用于之前未修改过hosts文件的情况）  
 
 终端操作：  
@@ -21,19 +21,10 @@ Welcome to the disable-macOS-updates wiki!
 1、访达打开/etc/目录(可按快捷键组合 Shift+Command+G 三个组合按键，并输入/etc)，复制一份hosts并改名为hosts.bak  
 2、复制hosts到此目录  
 
-二、将hosts内容添加到系统hosts  
+### 二、将hosts内容添加到系统hosts  
 （此方法适用于之前已经修改过hosts文件的情况）  
 
 1、使用文本编辑器打开系统当前hosts，将hosts从start到end的内容复制到hosts文件尾部  
-
-# 适用系统版本
-目前已在macOS 10.15.1测试通过。
-
-# 已知问题
-暂无。
-
-# 副作用
-未知。
 
 # 恢复/卸载
 之前是通过覆盖hosts方式：  
@@ -42,6 +33,15 @@ Welcome to the disable-macOS-updates wiki!
 
 通过追加内容到hosts尾部方式：  
 使用文本编辑器打开系统当前hosts，将hosts里关于本项目的内容删除即可。  
+
+# 适用系统版本
+目前已在macOS 10.15.1和10.15.4测试通过。
+
+# 已知问题
+暂无。
+
+# 副作用
+未知。
 
 # 其它
 1、如果修改hosts内容并重启系统后，程序坞/启动器的设置图标仍然有小红点，需要在终端输入以下命令即可  
