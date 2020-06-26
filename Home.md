@@ -8,7 +8,7 @@ Welcome to the disable-macOS-updates wiki!
 # 使用方法
 以下任选一种即可。
 
-一、下载hosts替换系统原有的hosts  
+一、[下载](https://github.com/lirunext/disable-macOS-updates/blob/master/hosts)hosts替换系统原有的hosts  
 （此方法适用于之前未修改过hosts文件的情况）  
 
 终端操作：  
